@@ -6,6 +6,10 @@ void setup() {
   Serial.begin(115200);
   Serial.println("=== SmartOTA Advanced Example ===");
   
+  // Configure LED status pin (default is GPIO 2 - built-in LED)
+  // You can change it to any GPIO pin you want
+  ota.setStatusLED(2); // GPIO 2 is the built-in LED on most ESP8266 boards
+  
   // Configure WiFi manager with simple credentials
   ota.setWiFiManagerCredentials("SmartOTA_Username", "SmartOTA_Advanced");
   

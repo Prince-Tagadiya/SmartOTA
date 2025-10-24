@@ -1,6 +1,6 @@
 #include "SmartOTA.h"
 
-// Premium Professional Minimalist CSS
+// Modern Responsive CSS with Gradients and Animations
 const char* CSS_STYLE = R"(
 <style>
 * {
@@ -10,256 +10,162 @@ const char* CSS_STYLE = R"(
 }
 
 body {
-    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-    background: #f8fafc;
-    color: #1a202c;
-    line-height: 1.6;
-}
-
-.header {
-    background: white;
-    border-bottom: 1px solid #e2e8f0;
-    padding: 1rem 2rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
     display: flex;
-    justify-content: space-between;
     align-items: center;
-}
-
-.logo {
-    font-size: 1.5rem;
-    font-weight: 700;
-    color: #2d3748;
-}
-
-.status-badge {
-    padding: 0.5rem 1rem;
-    border-radius: 20px;
-    font-size: 0.875rem;
-    font-weight: 500;
-}
-
-.status-connected {
-    background: #c6f6d5;
-    color: #22543d;
-}
-
-.status-disconnected {
-    background: #fed7d7;
-    color: #742a2a;
+    justify-content: center;
+    padding: 20px;
 }
 
 .container {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 2rem;
-}
-
-.dashboard-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 2rem;
-    margin-bottom: 2rem;
-}
-
-.card {
     background: white;
-    border-radius: 12px;
-    padding: 1.5rem;
-    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
-    border: 1px solid #e2e8f0;
+    border-radius: 15px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+    padding: 40px;
+    width: 100%;
+    max-width: 500px;
+    animation: slideUp 0.5s ease-out;
 }
 
-.card-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-bottom: 1rem;
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
 
-.card-title {
-    font-size: 1.125rem;
-    font-weight: 600;
-    color: #2d3748;
-}
-
-.wifi-info {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 1rem;
-}
-
-.info-item {
-    padding: 0.75rem;
-    background: #f7fafc;
-    border-radius: 8px;
-    border: 1px solid #e2e8f0;
-}
-
-.info-label {
-    font-size: 0.75rem;
-    color: #718096;
-    text-transform: uppercase;
-    font-weight: 500;
-    margin-bottom: 0.25rem;
-}
-
-.info-value {
-    font-size: 0.875rem;
-    color: #2d3748;
-    font-weight: 500;
+h1 {
+    color: #333;
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2em;
+    font-weight: 300;
 }
 
 .form-group {
-    margin-bottom: 1rem;
+    margin-bottom: 20px;
 }
 
-.form-label {
+label {
     display: block;
-    font-size: 0.875rem;
+    margin-bottom: 8px;
+    color: #555;
     font-weight: 500;
-    color: #374151;
-    margin-bottom: 0.5rem;
 }
 
-.form-input {
+input[type="text"], input[type="password"] {
     width: 100%;
-    padding: 0.75rem;
-    border: 1px solid #d1d5db;
+    padding: 12px 15px;
+    border: 2px solid #e1e5e9;
     border-radius: 8px;
-    font-size: 0.875rem;
-    transition: border-color 0.2s, box-shadow 0.2s;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+    background: #f8f9fa;
 }
 
-.form-input:focus {
+input[type="text"]:focus, input[type="password"]:focus {
     outline: none;
-    border-color: #3b82f6;
-    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+    border-color: #667eea;
+    background: white;
 }
 
 .btn {
-    display: inline-flex;
-    align-items: center;
-    padding: 0.75rem 1.5rem;
-    border-radius: 8px;
-    font-size: 0.875rem;
-    font-weight: 500;
-    text-decoration: none;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
     border: none;
+    padding: 12px 30px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 500;
     cursor: pointer;
-    transition: all 0.2s;
-    margin: 0.25rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    margin: 5px;
+    min-width: 120px;
 }
 
-.btn-primary {
-    background: #3b82f6;
-    color: white;
-}
-
-.btn-primary:hover {
-    background: #2563eb;
-}
-
-.btn-secondary {
-    background: #6b7280;
-    color: white;
-}
-
-.btn-secondary:hover {
-    background: #4b5563;
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
 }
 
 .btn-danger {
-    background: #ef4444;
-    color: white;
+    background: linear-gradient(135deg, #ff6b6b 0%, #ee5a52 100%);
 }
 
 .btn-danger:hover {
-    background: #dc2626;
-}
-
-.btn-success {
-    background: #10b981;
-    color: white;
-}
-
-.btn-success:hover {
-    background: #059669;
-}
-
-.btn-warning {
-    background: #f59e0b;
-    color: white;
-}
-
-.btn-warning:hover {
-    background: #d97706;
+    box-shadow: 0 5px 15px rgba(255, 107, 107, 0.4);
 }
 
 .btn-container {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.5rem;
-    margin-top: 1.5rem;
+    text-align: center;
+    margin-top: 30px;
 }
 
-.section {
-    margin-bottom: 2rem;
+.status {
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    text-align: center;
+    font-weight: 500;
 }
 
-.section-title {
-    font-size: 1.25rem;
-    font-weight: 600;
-    color: #2d3748;
-    margin-bottom: 1rem;
-    padding-bottom: 0.5rem;
-    border-bottom: 2px solid #e2e8f0;
+.status.success {
+    background: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
 }
 
-.password-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 1rem;
+.status.error {
+    background: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+.status.info {
+    background: #d1ecf1;
+    color: #0c5460;
+    border: 1px solid #bee5eb;
 }
 
 .terminal {
-    background: #1a202c;
-    color: #e2e8f0;
-    padding: 1rem;
+    background: #1e1e1e;
+    color: #00ff00;
+    padding: 15px;
     border-radius: 8px;
-    font-family: 'Monaco', 'Menlo', monospace;
-    font-size: 0.875rem;
-    height: 300px;
+    font-family: 'Courier New', monospace;
+    font-size: 14px;
+    height: 200px;
     overflow-y: auto;
-    white-space: pre-wrap;
+    margin-top: 20px;
     display: none;
 }
 
-.terminal-controls {
-    display: flex;
-    gap: 0.5rem;
-    margin-bottom: 1rem;
+.watermark {
+    text-align: center;
+    margin-top: 30px;
+    color: #999;
+    font-size: 12px;
 }
 
-@media (max-width: 768px) {
-    .dashboard-grid {
-        grid-template-columns: 1fr;
+@media (max-width: 600px) {
+    .container {
+        padding: 20px;
+        margin: 10px;
     }
     
-    .wifi-info {
-        grid-template-columns: 1fr;
-    }
-    
-    .password-grid {
-        grid-template-columns: 1fr;
-    }
-    
-    .btn-container {
-        flex-direction: column;
+    h1 {
+        font-size: 1.5em;
     }
     
     .btn {
         width: 100%;
-        justify-content: center;
+        margin: 5px 0;
     }
 }
 </style>
@@ -273,6 +179,7 @@ SmartOTA::SmartOTA(const char* deviceName, int otaPort) {
     this->server = nullptr;
     this->wifiManagerHostname = "";
     this->wifiManagerPassword = "";
+    this->ledPin = 2; // Default to GPIO 2 (built-in LED)
 }
 
 void SmartOTA::begin() {
@@ -280,6 +187,10 @@ void SmartOTA::begin() {
     Serial.println();
     Serial.println("SmartOTA Library Starting...");
     Serial.println("Device: " + deviceName);
+    
+    // Initialize LED pin
+    pinMode(ledPin, OUTPUT);
+    digitalWrite(ledPin, HIGH); // Turn off LED initially (HIGH = OFF for most ESP8266 boards)
     
     // Initialize EEPROM
     EEPROM.begin(EEPROM_SIZE);
@@ -463,290 +374,78 @@ void SmartOTA::startWebServer() {
 }
 
 void SmartOTA::handleRoot() {
-    String wifiStatus = (WiFi.status() == WL_CONNECTED) ? "Connected" : "Disconnected";
-    String wifiSSID = (WiFi.status() == WL_CONNECTED) ? WiFi.SSID() : "Not Connected";
-    String wifiIP = (WiFi.status() == WL_CONNECTED) ? WiFi.localIP().toString() : "N/A";
-    String wifiRSSI = (WiFi.status() == WL_CONNECTED) ? String(WiFi.RSSI()) + " dBm" : "N/A";
-    
     String html = "<!DOCTYPE html>"
                   "<html>"
                   "<head>"
                   "<meta charset=\"UTF-8\">"
                   "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">"
-                  "<title>SmartOTA Dashboard - " + deviceName + "</title>"
+                  "<title>SmartOTA Setup - " + deviceName + "</title>"
                   + String(CSS_STYLE) +
                   "</head>"
                   "<body>"
-                  "<div class=\"header\">"
-                  "<div class=\"logo\">SmartOTA</div>"
-                  "<div class=\"status-badge " + (WiFi.status() == WL_CONNECTED ? "status-connected" : "status-disconnected") + "\">"
-                  + wifiStatus + "</div>"
-                  "</div>"
-                  "<div style=\"text-align: center; padding: 10px; background: #f1f5f9; border-bottom: 1px solid #e2e8f0; color: #64748b; font-size: 0.875rem; font-weight: 500;\">"
-                  "Developed by Prince Tagadiya | SmartOTA Library v1.0"
-                  "</div>"
                   "<div class=\"container\">"
-                  "<div class=\"dashboard-grid\">"
-                  "<div class=\"card\">"
-                  "<div class=\"card-header\">"
-                  "<div class=\"card-title\">📡 WiFi Information</div>"
+                  "<h1>🔧 SmartOTA Setup</h1>"
+                  "<div class=\"status info\">"
+                  "Device: " + deviceName + "<br>"
+                  "Connect to WiFi: " + (wifiManagerHostname.length() > 0 ? wifiManagerHostname : "SmartOTA_Setup_" + deviceName) + "<br>"
+                  "Status: " + (wifiManagerPassword.length() > 0 ? "Password Protected" : "Open Network") +
                   "</div>"
-                  "<div class=\"wifi-info\">"
-                  "<div class=\"info-item\">"
-                  "<div class=\"info-label\">SSID</div>"
-                  "<div class=\"info-value\">" + wifiSSID + "</div>"
-                  "</div>"
-                  "<div class=\"info-item\">"
-                  "<div class=\"info-label\">IP Address</div>"
-                  "<div class=\"info-value\">" + wifiIP + "</div>"
-                  "</div>"
-                  "<div class=\"info-item\">"
-                  "<div class=\"info-label\">Signal Strength</div>"
-                  "<div class=\"info-value\">" + wifiRSSI + "</div>"
-                  "</div>"
-                  "<div class=\"info-item\">"
-                  "<div class=\"info-label\">Device</div>"
-                  "<div class=\"info-value\">" + deviceName + "</div>"
-                  "</div>"
-                  "<div class=\"info-item\">"
-                  "<div class=\"info-label\">LED Status</div>"
-                  "<div class=\"info-value\">" + (WiFi.status() == WL_CONNECTED ? "🟢 Connected (Solid)" : (setupMode ? "🟡 Setup Mode (Slow Blink)" : "🔴 Connecting (Fast Blink)")) + "</div>"
-                  "</div>"
-                  "</div>"
-                  "</div>"
-                  "<div class=\"card\">"
-                  "<div class=\"card-header\">"
-                  "<div class=\"card-title\">⚡ Quick Actions</div>"
-                  "</div>"
-                  "<div class=\"btn-container\">"
-                  "<button class=\"btn btn-success\" onclick=\"openSerialMonitor()\">📺 Serial Monitor</button>"
-                  "<button class=\"btn btn-warning\" onclick=\"scanWiFi()\">🔍 Scan Networks</button>"
-                  "<button class=\"btn btn-secondary\" onclick=\"testLED()\">💡 Test LED</button>"
-                  "<button class=\"btn btn-danger\" onclick=\"disconnectWiFi()\">📡 Disconnect WiFi</button>"
-                  "<button class=\"btn btn-danger\" onclick=\"resetDevice()\">🔄 Factory Reset</button>"
-                  "</div>"
-                  "</div>"
-                  "</div>"
-                  "<div class=\"section\">"
-                  "<div class=\"section-title\">🔧 WiFi Configuration</div>"
-                  "<form id=\"wifiForm\">"
-                  "<div class=\"card\">"
+                  "<form id=\"configForm\">"
                   "<div class=\"form-group\">"
-                  "<label class=\"form-label\" for=\"ssid\">WiFi Network</label>"
-                  "<div style=\"display: flex; gap: 0.5rem;\">"
-                  "<input type=\"text\" id=\"ssid\" name=\"ssid\" class=\"form-input\" required placeholder=\"Enter WiFi network name\" style=\"flex: 1;\">"
-                  "<button type=\"button\" class=\"btn btn-secondary\" onclick=\"scanWiFi()\">Scan</button>"
+                  "<label for=\"ssid\">WiFi SSID:</label>"
+                  "<div style=\"display: flex; gap: 10px;\">"
+                  "<input type=\"text\" id=\"ssid\" name=\"ssid\" required placeholder=\"Enter your WiFi network name\" style=\"flex: 1;\">"
+                  "<button type=\"button\" class=\"btn\" onclick=\"scanWiFi()\" style=\"min-width: 80px;\">🔍 Scan</button>"
                   "</div>"
-                  "<select id=\"wifiList\" onchange=\"selectWiFi()\" class=\"form-input\" style=\"margin-top: 0.5rem; display: none;\">"
+                  "<select id=\"wifiList\" onchange=\"selectWiFi()\" style=\"width: 100%; margin-top: 10px; padding: 8px; border: 1px solid #ddd; border-radius: 4px; display: none;\">"
                   "<option value=\"\">Select from scanned networks...</option>"
                   "</select>"
                   "</div>"
                   "<div class=\"form-group\">"
-                  "<label class=\"form-label\" for=\"password\">WiFi Password</label>"
-                  "<input type=\"password\" id=\"password\" name=\"password\" class=\"form-input\" placeholder=\"Enter WiFi password\">"
+                  "<label for=\"password\">WiFi Password:</label>"
+                  "<input type=\"password\" id=\"password\" name=\"password\" placeholder=\"Enter your WiFi password\">"
+                  "</div>"
+                  "<div class=\"form-group\">"
+                  "<label for=\"otaPassword\">OTA Password:</label>"
+                  "<input type=\"password\" id=\"otaPassword\" name=\"otaPassword\" required placeholder=\"Set a password for OTA updates\">"
+                  "</div>"
+                  "<div class=\"form-group\">"
+                  "<label for=\"deviceName\">Device Name (Optional):</label>"
+                  "<input type=\"text\" id=\"deviceName\" name=\"deviceName\" placeholder=\"Custom device name (default: current name)\">"
+                  "</div>"
+                  "<hr style=\"margin: 20px 0; border: 1px solid #eee;\">"
+                  "<h3 style=\"color: #333; margin-bottom: 15px;\">WiFi Manager Settings (Advanced)</h3>"
+                  "<div class=\"form-group\">"
+                  "<label for=\"wifiManagerHostname\">WiFi Manager Hostname (Optional):</label>"
+                  "<input type=\"text\" id=\"wifiManagerHostname\" name=\"wifiManagerHostname\" placeholder=\"Custom WiFi manager name (default: SmartOTA_Setup_DeviceName)\">"
+                  "</div>"
+                  "<div class=\"form-group\">"
+                  "<label for=\"wifiManagerPassword\">WiFi Manager Password (Optional):</label>"
+                  "<input type=\"password\" id=\"wifiManagerPassword\" name=\"wifiManagerPassword\" placeholder=\"Password for WiFi manager (leave empty for open network)\">"
                   "</div>"
                   "<div class=\"btn-container\">"
-                  "<button type=\"submit\" class=\"btn btn-primary\">💾 Save WiFi Settings</button>"
-                  "</div>"
-                  "</div>"
-                  "</form>"
-                  "</div>"
-                  "<div class=\"section\">"
-                  "<div class=\"section-title\">🔐 Password Management</div>"
-                  "<form id=\"passwordForm\">"
-                  "<div class=\"card\">"
-                  "<div class=\"password-grid\">"
-                  "<div class=\"form-group\">"
-                  "<label class=\"form-label\" for=\"otaPassword\">OTA Password</label>"
-                  "<input type=\"password\" id=\"otaPassword\" name=\"otaPassword\" class=\"form-input\" required placeholder=\"Set OTA update password\">"
-                  "</div>"
-                  "<div class=\"form-group\">"
-                  "<label class=\"form-label\" for=\"deviceName\">Device Name</label>"
-                  "<input type=\"text\" id=\"deviceName\" name=\"deviceName\" class=\"form-input\" placeholder=\"Custom device name\">"
-                  "</div>"
-                  "</div>"
-                  "<div class=\"btn-container\">"
-                  "<button type=\"submit\" class=\"btn btn-primary\">💾 Save Passwords</button>"
-                  "</div>"
+                  "<button type=\"submit\" class=\"btn\">💾 Save & Reboot</button>"
+                  "<button type=\"button\" class=\"btn btn-danger\" onclick=\"resetDevice()\">🔄 Reset</button>"
+                  "<button type=\"button\" class=\"btn\" onclick=\"openSerialMonitor()\" style=\"background: linear-gradient(135deg, #28a745 0%, #20c997 100%);\">📺 Serial Monitor</button>"
                   "</div>"
                   "</form>"
-                  "</div>"
-                  "<div class=\"section\">"
-                  "<div class=\"section-title\">⚙️ Advanced Settings</div>"
-                  "<form id=\"advancedForm\">"
-                  "<div class=\"card\">"
-                  "<div class=\"password-grid\">"
-                  "<div class=\"form-group\">"
-                  "<label class=\"form-label\" for=\"wifiManagerHostname\">Setup Portal Name</label>"
-                  "<input type=\"text\" id=\"wifiManagerHostname\" name=\"wifiManagerHostname\" class=\"form-input\" placeholder=\"Custom setup portal name\">"
-                  "</div>"
-                  "<div class=\"form-group\">"
-                  "<label class=\"form-label\" for=\"wifiManagerPassword\">Setup Portal Password</label>"
-                  "<input type=\"password\" id=\"wifiManagerPassword\" name=\"wifiManagerPassword\" class=\"form-input\" placeholder=\"Password for setup portal\">"
-                  "</div>"
-                  "</div>"
-                  "<div class=\"btn-container\">"
-                  "<button type=\"submit\" class=\"btn btn-primary\">💾 Save Advanced Settings</button>"
-                  "</div>"
-                  "</div>"
-                  "</form>"
-                  "</div>"
                   "<div id=\"terminal\" class=\"terminal\"></div>"
+                  "<div class=\"watermark\">"
+                  "SmartOTA by Prince Tagadiya"
+                  "</div>"
                   "</div>"
                   "<script>"
-                  "// Global function definitions"
-                  "function showNotification(message, type) {"
-                  "const notification = document.createElement('div');"
-                  "notification.style.cssText = 'position: fixed; top: 20px; right: 20px; padding: 15px 20px; border-radius: 8px; color: white; font-weight: 500; z-index: 1000; max-width: 400px;';"
-                  "notification.style.background = type === 'success' ? '#10b981' : '#ef4444';"
-                  "notification.textContent = message;"
-                  "document.body.appendChild(notification);"
-                  "setTimeout(() => {"
-                  "notification.remove();"
-                  "}, 5000);"
-                  "}"
-                  ""
-                  "function resetDevice() {"
-                  "if (confirm('Are you sure you want to reset all settings? This will erase all saved credentials and reboot the device.')) {"
-                  "fetch('/reset', { method: 'POST' })"
-                  ".then(response => response.text())"
-                  ".then(data => {"
-                  "alert('Device reset! Rebooting...');"
-                  "setTimeout(() => {"
-                  "window.location.reload();"
-                  "}, 2000);"
-                  "})"
-                  ".catch(error => {"
-                  "alert('Error resetting device: ' + error);"
-                  "});"
-                  "}"
-                  "}"
-                  ""
-                  "function scanWiFi() {"
-                  "document.getElementById('wifiList').style.display = 'block';"
-                  "document.getElementById('wifiList').innerHTML = '<option value=\"\">Scanning networks...</option>';"
-                  "fetch('/wifi-scan')"
-                  ".then(response => {"
-                  "if (!response.ok) {"
-                  "throw new Error('Network response was not ok');"
-                  "}"
-                  "return response.json();"
-                  "})"
-                  ".then(data => {"
-                  "if (data.error) {"
-                  "document.getElementById('wifiList').innerHTML = '<option value=\"\">Error: ' + data.error + '</option>';"
-                  "return;"
-                  "}"
-                  "let options = '<option value=\"\">Select from scanned networks...</option>';"
-                  "if (data.length === 0) {"
-                  "options = '<option value=\"\">No networks found</option>';"
-                  "} else {"
-                  "data.forEach(network => {"
-                  "const encryption = network.encryption > 0 ? '🔒' : '🔓';"
-                  "options += '<option value=\"' + network.ssid + '\">' + encryption + ' ' + network.ssid + ' (' + network.rssi + ' dBm)</option>';"
-                  "});"
-                  "}"
-                  "document.getElementById('wifiList').innerHTML = options;"
-                  "})"
-                  ".catch(error => {"
-                  "console.error('WiFi scan error:', error);"
-                  "document.getElementById('wifiList').innerHTML = '<option value=\"\">Error scanning networks: ' + error.message + '</option>';"
-                  "});"
-                  "}"
-                  ""
-                  "function selectWiFi() {"
-                  "const selectedSSID = document.getElementById('wifiList').value;"
-                  "if (selectedSSID) {"
-                  "document.getElementById('ssid').value = selectedSSID;"
-                  "}"
-                  "}"
-                  ""
-                  "function openSerialMonitor() {"
-                  "window.open('/serial-monitor', '_blank', 'width=800,height=600');"
-                  "}"
-                  ""
-                  "function testLED() {"
-                  "fetch('/test-led')"
-                  ".then(response => response.text())"
-                  ".then(data => {"
-                  "showNotification('💡 LED Test: ' + data, 'success');"
-                  "})"
-                  ".catch(error => {"
-                  "showNotification('❌ LED Test Error: ' + error, 'error');"
-                  "});"
-                  "}"
-                  ""
-                  "function disconnectWiFi() {"
-                  "if (confirm('Are you sure you want to disconnect from WiFi?\\n\\nThis will start the setup portal.')) {"
-                  "const setupPortalName = '" + (wifiManagerHostname.length() > 0 ? wifiManagerHostname : "SmartOTA_Setup_" + deviceName) + "';"
-                  "const setupPortalPassword = '" + (wifiManagerPassword.length() > 0 ? wifiManagerPassword : "No password") + "';"
-                  "fetch('/disconnect', { method: 'POST' })"
-                  ".then(response => response.text())"
-                  ".then(data => {"
-                  "const message = '📡 WiFi Disconnected!\\n\\n' +"
-                  "'✅ Setup Portal Starting...\\n' +"
-                  "'📱 Connect to WiFi: ' + setupPortalName + '\\n' +"
-                  "'🔐 Password: ' + setupPortalPassword + '\\n' +"
-                  "'🌐 Web Interface: http://192.168.4.1\\n\\n' +"
-                  "'Don\\'t panic! Your ESP8266 is working fine.\\n' +"
-                  "'Just connect to the setup portal to reconfigure WiFi.';"
-                  "alert(message);"
-                  "setTimeout(() => {"
-                  "window.location.href = 'http://192.168.4.1';"
-                  "}, 3000);"
-                  "})"
-                  ".catch(error => {"
-                  "alert('Error disconnecting WiFi: ' + error);"
-                  "});"
-                  "}"
-                  "}"
-                  ""
-                  "// WiFi Configuration Form"
-                  "document.getElementById('wifiForm').addEventListener('submit', function(e) {"
+                  "document.getElementById('configForm').addEventListener('submit', function(e) {"
                   "e.preventDefault();"
                   "const formData = new FormData(this);"
                   "const data = {"
                   "ssid: formData.get('ssid'),"
                   "password: formData.get('password'),"
-                  "otaPassword: '',"
-                  "deviceName: '',"
-                  "wifiManagerHostname: '',"
-                  "wifiManagerPassword: ''"
-                  "};"
-                  "saveSettings(data, 'WiFi settings');"
-                  "});"
-                  ""
-                  "// Password Management Form"
-                  "document.getElementById('passwordForm').addEventListener('submit', function(e) {"
-                  "e.preventDefault();"
-                  "const formData = new FormData(this);"
-                  "const data = {"
-                  "ssid: '',"
-                  "password: '',"
                   "otaPassword: formData.get('otaPassword'),"
                   "deviceName: formData.get('deviceName'),"
-                  "wifiManagerHostname: '',"
-                  "wifiManagerPassword: ''"
-                  "};"
-                  "saveSettings(data, 'Password settings');"
-                  "});"
-                  ""
-                  "// Advanced Settings Form"
-                  "document.getElementById('advancedForm').addEventListener('submit', function(e) {"
-                  "e.preventDefault();"
-                  "const formData = new FormData(this);"
-                  "const data = {"
-                  "ssid: '',"
-                  "password: '',"
-                  "otaPassword: '',"
-                  "deviceName: '',"
                   "wifiManagerHostname: formData.get('wifiManagerHostname'),"
                   "wifiManagerPassword: formData.get('wifiManagerPassword')"
                   "};"
-                  "saveSettings(data, 'Advanced settings');"
-                  "});"
-                  ""
-                  "function saveSettings(data, sectionName) {"
                   "fetch('/save', {"
                   "method: 'POST',"
                   "headers: {"
@@ -755,21 +454,35 @@ void SmartOTA::handleRoot() {
                   "body: JSON.stringify(data)"
                   "})"
                   ".then(response => response.text())"
-                  ".then(response => {"
-                  "if (response.includes('success')) {"
-                  "showNotification('✅ ' + sectionName + ' saved successfully!', 'success');"
+                  ".then(data => {"
+                  "if (data.includes('success')) {"
+                  "document.querySelector('.status').innerHTML = '✅ Saved! Rebooting...';"
+                  "document.querySelector('.status').className = 'status success';"
                   "setTimeout(() => {"
                   "window.location.reload();"
-                  "}, 2000);"
+                  "}, 3000);"
                   "} else {"
-                  "showNotification('❌ Error saving ' + sectionName + ': ' + response, 'error');"
+                  "document.querySelector('.status').innerHTML = '❌ Error: ' + data;"
+                  "document.querySelector('.status').className = 'status error';"
                   "}"
                   "})"
                   ".catch(error => {"
-                  "showNotification('❌ Error saving ' + sectionName + ': ' + error, 'error');"
+                  "document.querySelector('.status').innerHTML = '❌ Error: ' + error;"
+                  "document.querySelector('.status').className = 'status error';"
+                  "});"
+                  "});"
+                  "function resetDevice() {"
+                  "if (confirm('Are you sure you want to reset all settings? This will erase all saved credentials.')) {"
+                  "fetch('/reset', { method: 'POST' })"
+                  ".then(response => response.text())"
+                  ".then(data => {"
+                  "alert('Device reset! Rebooting...');"
+                  "setTimeout(() => {"
+                  "window.location.reload();"
+                  "}, 2000);"
                   "});"
                   "}"
-                  ""
+                  "}"
                   "function checkOTAProgress() {"
                   "fetch('/ota-progress')"
                   ".then(response => response.text())"
@@ -781,6 +494,31 @@ void SmartOTA::handleRoot() {
                   "});"
                   "}"
                   "setInterval(checkOTAProgress, 2000);"
+                  "function scanWiFi() {"
+                  "document.getElementById('wifiList').style.display = 'block';"
+                  "document.getElementById('wifiList').innerHTML = '<option value=\"\">Scanning networks...</option>';"
+                  "fetch('/wifi-scan')"
+                  ".then(response => response.json())"
+                  ".then(data => {"
+                  "let options = '<option value=\"\">Select from scanned networks...</option>';"
+                  "data.forEach(network => {"
+                  "options += '<option value=\"' + network.ssid + '\">' + network.ssid + ' (' + network.rssi + ' dBm)</option>';"
+                  "});"
+                  "document.getElementById('wifiList').innerHTML = options;"
+                  "})"
+                  ".catch(error => {"
+                  "document.getElementById('wifiList').innerHTML = '<option value=\"\">Error scanning networks</option>';"
+                  "});"
+                  "}"
+                  "function selectWiFi() {"
+                  "const selectedSSID = document.getElementById('wifiList').value;"
+                  "if (selectedSSID) {"
+                  "document.getElementById('ssid').value = selectedSSID;"
+                  "}"
+                  "}"
+                  "function openSerialMonitor() {"
+                  "window.open('/serial-monitor', '_blank', 'width=800,height=600');"
+                  "}"
                   "</script>"
                   "</body>"
                   "</html>";
@@ -968,17 +706,17 @@ void SmartOTA::blinkLED() {
         // Blink LED while in setup mode (slow blink)
         if (millis() - lastBlink > 500) {
             ledState = !ledState;
-            digitalWrite(LED_BUILTIN, ledState ? LOW : HIGH);
+            digitalWrite(ledPin, ledState ? LOW : HIGH);
             lastBlink = millis();
         }
     } else if (wifiConnected) {
         // Solid LED when WiFi is connected
-        digitalWrite(LED_BUILTIN, LOW); // LED ON when connected
+        digitalWrite(ledPin, LOW); // LED ON when connected
     } else {
         // Fast blink when trying to connect
         if (millis() - lastBlink > 100) {
             ledState = !ledState;
-            digitalWrite(LED_BUILTIN, ledState ? LOW : HIGH);
+            digitalWrite(ledPin, ledState ? LOW : HIGH);
             lastBlink = millis();
         }
     }
@@ -1067,22 +805,12 @@ void SmartOTA::handleSerialMonitor() {
                   ".status { background: #10b981; color: #fff; padding: 8px 16px; border-radius: 20px; font-size: 12px; font-weight: 500; }"
                   "</style>"
                   "</head><body>"
-                  "<div class=\"header\">"
-                  "<div class=\"title\">📺 Serial Monitor</div>"
-                  "<div class=\"status\">Connected</div>"
-                  "</div>"
-                  "<div style=\"text-align: center; padding: 8px; background: #2d3748; color: #a0aec0; font-size: 0.75rem; font-weight: 500; margin-bottom: 15px; border-radius: 6px;\">"
-                  "Developed by Prince Tagadiya | SmartOTA Library v1.0"
-                  "</div>"
                   "<div class=\"controls\">"
-                  "<button class=\"btn btn-success\" onclick=\"clearTerminal()\">🗑️ Clear</button>"
-                  "<button class=\"btn btn-secondary\" onclick=\"location.reload()\">🔄 Refresh</button>"
-                  "<button class=\"btn\" onclick=\"window.open('/', '_self')\">🏠 Back to Dashboard</button>"
-                  "<button class=\"btn btn-danger\" onclick=\"window.close()\">❌ Close</button>"
+                  "<button class=\"btn\" onclick=\"clearTerminal()\">Clear</button>"
+                  "<button class=\"btn\" onclick=\"location.reload()\">Refresh</button>"
+                  "<button class=\"btn\" onclick=\"window.close()\">Close</button>"
                   "</div>"
-                  "<div id=\"terminal\">SmartOTA Serial Monitor - Connected\\n"
-                  "Real-time serial output from your ESP8266\\n"
-                  "Use the controls above to manage the terminal\\n\\n</div>"
+                  "<div id=\"terminal\">SmartOTA Serial Monitor - Connected\\n</div>"
                   "<script>"
                   "function clearTerminal() { document.getElementById('terminal').innerHTML = 'Terminal cleared\\n\\n'; }"
                   "function updateTerminal() {"
@@ -1108,22 +836,22 @@ void SmartOTA::handleTestLED() {
     
     // Test LED by blinking it 5 times
     for (int i = 0; i < 5; i++) {
-        digitalWrite(LED_BUILTIN, LOW);  // LED ON
+        digitalWrite(ledPin, LOW);  // LED ON
         delay(200);
-        digitalWrite(LED_BUILTIN, HIGH); // LED OFF
+        digitalWrite(ledPin, HIGH); // LED OFF
         delay(200);
     }
     
     // Return LED to normal state
     if (wifiConnected) {
-        digitalWrite(LED_BUILTIN, LOW); // Solid when connected
+        digitalWrite(ledPin, LOW); // Solid when connected
     } else if (setupMode) {
         // Will be handled by blinkLED() in next cycle
     } else {
         // Will be handled by blinkLED() in next cycle
     }
     
-    String status = "LED blinked 5 times. Current status: ";
+    String status = "LED blinked 5 times on GPIO " + String(ledPin) + ". Current status: ";
     if (wifiConnected) {
         status += "Connected (Solid)";
     } else if (setupMode) {
@@ -1134,4 +862,15 @@ void SmartOTA::handleTestLED() {
     
     server->send(200, "text/plain", status);
     Serial.println("LED test completed");
+}
+
+void SmartOTA::setLEDPin(int pin) {
+    this->ledPin = pin;
+    pinMode(ledPin, OUTPUT);
+    digitalWrite(ledPin, HIGH); // Turn off LED initially
+    Serial.println("LED pin set to GPIO " + String(ledPin));
+}
+
+void SmartOTA::setStatusLED(int pin) {
+    setLEDPin(pin); // Alias for setLEDPin
 }

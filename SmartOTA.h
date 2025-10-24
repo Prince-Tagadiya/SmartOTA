@@ -15,6 +15,7 @@ private:
     ESP8266WebServer* server;
     String wifiManagerHostname;
     String wifiManagerPassword;
+    int ledPin;
     
     // EEPROM addresses
     static const int EEPROM_SIZE = 256; // Increased for WiFi manager settings
@@ -49,6 +50,8 @@ public:
     void setWiFiManagerCredentials(const char* hostname, const char* password);
     void setWiFiManagerHostname(const char* hostname);
     void setWiFiManagerPassword(const char* password);
+    void setLEDPin(int pin);
+    void setStatusLED(int pin);
 };
 
 #endif
