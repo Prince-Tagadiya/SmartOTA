@@ -9,11 +9,11 @@
 
 **Professional WiFi Management & OTA Updates for ESP8266**
 
-*Developed by [Prince Tagadiya](https://github.com/princetagadiya11)*
+*Developed by [Prince Tagadiya](https://github.com/Prince-Tagadiya)*
 
-[![GitHub stars](https://img.shields.io/github/stars/princetagadiya11/SmartOTA?style=social)](https://github.com/princetagadiya11/SmartOTA)
-[![GitHub forks](https://img.shields.io/github/forks/princetagadiya11/SmartOTA?style=social)](https://github.com/princetagadiya11/SmartOTA)
-[![GitHub issues](https://img.shields.io/github/issues/princetagadiya11/SmartOTA)](https://github.com/princetagadiya11/SmartOTA/issues)
+[![GitHub stars](https://img.shields.io/github/stars/Prince-Tagadiya/SmartOTA?style=social)](https://github.com/Prince-Tagadiya/SmartOTA)
+[![GitHub forks](https://img.shields.io/github/forks/Prince-Tagadiya/SmartOTA?style=social)](https://github.com/Prince-Tagadiya/SmartOTA)
+[![GitHub issues](https://img.shields.io/github/issues/Prince-Tagadiya/SmartOTA)](https://github.com/Prince-Tagadiya/SmartOTA/issues)
 
 </div>
 
@@ -482,12 +482,12 @@ We welcome feature requests! Please open an issue with the "enhancement" label.
 ## 📞 Support
 
 ### 🆘 **Getting Help**
-- **GitHub Issues**: [Open an issue](https://github.com/princetagadiya11/SmartOTA/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/princetagadiya11/SmartOTA/discussions)
+- **GitHub Issues**: [Open an issue](https://github.com/Prince-Tagadiya/SmartOTA/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/Prince-Tagadiya/SmartOTA/discussions)
 - **Email**: princetagadiya11@gmail.com
 
 ### 📚 **Documentation**
-- **Wiki**: [SmartOTA Wiki](https://github.com/princetagadiya11/SmartOTA/wiki)
+- **Wiki**: [SmartOTA Wiki](https://github.com/Prince-Tagadiya/SmartOTA/wiki)
 - **Examples**: Check the `examples/` folder
 - **API Reference**: See the [API Reference](#-api-reference) section
 
@@ -502,9 +502,9 @@ We welcome feature requests! Please open an issue with the "enhancement" label.
 
 <div align="center">
 
-**Made with ❤️ by [Prince Tagadiya](https://github.com/princetagadiya11)**
+**Made with ❤️ by [Prince Tagadiya](https://github.com/Prince-Tagadiya)**
 
-[![GitHub](https://img.shields.io/badge/GitHub-princetagadiya11-black?style=for-the-badge&logo=github)](https://github.com/princetagadiya11)
+[![GitHub](https://img.shields.io/badge/GitHub-Prince--Tagadiya-black?style=for-the-badge&logo=github)](https://github.com/Prince-Tagadiya)
 [![Email](https://img.shields.io/badge/Email-princetagadiya11@gmail.com-red?style=for-the-badge&logo=gmail)](mailto:princetagadiya11@gmail.com)
 
 *If you find this project helpful, please give it a ⭐ star!*

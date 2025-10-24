@@ -5,7 +5,7 @@ Thank you for your interest in contributing to SmartOTA! This document provides 
 ## 🤝 How to Contribute
 
 ### 🐛 Bug Reports
-- Use the [GitHub Issues](https://github.com/princetagadiya11/SmartOTA/issues) to report bugs
+- Use the [GitHub Issues](https://github.com/Prince-Tagadiya/SmartOTA/issues) to report bugs
 - Include detailed information about the bug
 - Provide steps to reproduce the issue
 - Include your ESP8266 board type and Arduino IDE version
@@ -64,7 +64,7 @@ Thank you for your interest in contributing to SmartOTA! This document provides 
 ## 📞 Support
 
 If you need help contributing:
-- Open a [GitHub Discussion](https://github.com/princetagadiya11/SmartOTA/discussions)
+- Open a [GitHub Discussion](https://github.com/Prince-Tagadiya/SmartOTA/discussions)
 - Email: princetagadiya11@gmail.com
 - Check existing issues for similar questions
 

@@ -41,7 +41,7 @@ Developed by Prince Tagadiya"
 
 # Set up remote repository
 echo "🔗 Setting up remote repository..."
-git remote add origin https://github.com/princetagadiya11/SmartOTA.git
+git remote add origin https://github.com/Prince-Tagadiya/SmartOTA.git
 
 # Create main branch
 echo "🌿 Creating main branch..."
@@ -54,5 +54,5 @@ echo "1. Push to GitHub: git push -u origin main"
 echo "2. Create releases on GitHub"
 echo "3. Submit to Arduino Library Manager"
 echo ""
-echo "🔗 Repository URL: https://github.com/princetagadiya11/SmartOTA"
+echo "🔗 Repository URL: https://github.com/Prince-Tagadiya/SmartOTA"
 echo "📧 Contact: princetagadiya11@gmail.com"

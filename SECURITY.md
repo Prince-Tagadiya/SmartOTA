@@ -68,4 +68,4 @@ If you discover a security vulnerability in SmartOTA, please report it responsib
 
 For security-related questions or reports:
 - **Email**: princetagadiya11@gmail.com
-- **GitHub**: [princetagadiya11](https://github.com/princetagadiya11)
+- **GitHub**: [Prince-Tagadiya](https://github.com/Prince-Tagadiya)
